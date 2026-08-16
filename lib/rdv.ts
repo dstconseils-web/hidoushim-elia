@@ -60,6 +60,10 @@ export type Reservation = {
   creeLe: string;
 };
 
+/** Nom du service de conversation. */
+export const NOM_PROJET = "Je parle l'hébreu";
+export const NOM_PROJET_HEBREU = "מדברים עברית";
+
 export const NIVEAUX = ["Débutant", "Faux débutant", "Intermédiaire", "Avancé"];
 
 export const JOURS_COURTS = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
@@ -199,13 +203,13 @@ export function fichierIcs(r: Reservation, prof: Professeur, fuseau: string): st
   return [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Cours d'hebreu//RDV//FR",
+    "PRODID:-//Je parle l\'hebreu//RDV//FR",
     "BEGIN:VEVENT",
     `UID:${r.id}@cours-hebreu`,
     `DTSTAMP:${stampUTC(Date.parse(r.creeLe))}`,
     `DTSTART:${stampUTC(debut)}`,
     `DTEND:${stampUTC(fin)}`,
-    `SUMMARY:${echapper(`Conversation en hébreu avec ${prof.nom}`)}`,
+    `SUMMARY:${echapper(`${NOM_PROJET} — conversation avec ${prof.nom}`)}`,
     `DESCRIPTION:${echapper(`${r.duree} minutes de conversation. ${prof.lieu}`)}`,
     `LOCATION:${echapper(prof.lieu)}`,
     "END:VEVENT",

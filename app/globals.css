@@ -1360,6 +1360,10 @@ body {
     padding: 1.1rem;
   }
 
+  .rdv-marque-nom {
+    font-size: 1.9rem;
+  }
+
   .rdv-fiche {
     flex-direction: column;
     align-items: center;
@@ -1383,7 +1387,48 @@ body {
   }
 }
 
-/* Encart « cours d'hébreu » sur l'accueil */
+/* ── Marque « Je parle l'hébreu » ─────────── */
+
+.rdv-marque {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.rdv-marque-hebreu {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.2rem;
+}
+
+.rdv-marque-nom {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+}
+
+.rdv-marque-baseline {
+  max-width: 520px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.cta-cours-hebreu {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.15rem;
+}
+
+/* Encart « Je parle l'hébreu » sur l'accueil */
 .cta-cours {
   text-align: center;
   margin-bottom: 2.5rem;

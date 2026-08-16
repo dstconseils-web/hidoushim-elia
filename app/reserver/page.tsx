@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import BookingWidget from "./BookingWidget";
+import { NOM_PROJET, NOM_PROJET_HEBREU } from "@/lib/rdv";
 
 export const metadata: Metadata = {
-  title: "Réserver une conversation en hébreu",
+  title: `${NOM_PROJET} — réserver une conversation`,
   description:
-    "Choisissez un créneau de 30 minutes pour parler hébreu, en direct, avec un professeur.",
+    "Je parle l'hébreu : 30 minutes de conversation en tête-à-tête avec un professeur. " +
+    "Choisissez votre créneau, la confirmation est immédiate.",
 };
 
 export default function ReserverPage() {
@@ -13,12 +15,18 @@ export default function ReserverPage() {
       <div className="breadcrumb">
         <a href="/">Accueil</a>
         <span>›</span>
-        Réserver
+        {NOM_PROJET}
       </div>
-      <h1 className="page-title">Parler hébreu, 30 minutes</h1>
-      <p className="page-subtitle">
-        Choisissez le jour et l'heure qui vous arrangent. La confirmation est immédiate.
-      </p>
+
+      <header className="rdv-marque">
+        <div className="rdv-marque-hebreu">{NOM_PROJET_HEBREU}</div>
+        <h1 className="rdv-marque-nom">{NOM_PROJET}</h1>
+        <p className="rdv-marque-baseline">
+          Trente minutes de conversation, en tête-à-tête. Choisissez le jour et l'heure qui vous
+          arrangent : la confirmation est immédiate.
+        </p>
+      </header>
+
       <BookingWidget />
     </>
   );

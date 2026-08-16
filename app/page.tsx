@@ -24,12 +24,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Cours d'hébreu */}
+      {/* Je parle l'hébreu */}
       <section className="hidoush-card cta-cours">
-        <div className="hidoush-card-title">Parler hébreu, 30 minutes</div>
+        <div className="cta-cours-hebreu">מדברים עברית</div>
+        <div className="hidoush-card-title">Je parle l'hébreu</div>
         <p className="hidoush-card-excerpt">
-          Une conversation en tête-à-tête, à votre niveau. Choisissez un créneau dans le
-          calendrier : la confirmation est immédiate.
+          Trente minutes de conversation en tête-à-tête, à votre niveau. Choisissez un créneau
+          dans le calendrier : la confirmation est immédiate.
         </p>
         <a href="/reserver" className="btn btn-primary">
           🗓️ Réserver un créneau
