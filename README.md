@@ -1,8 +1,8 @@
-# Hidoushim d'Elia
+# Je parle l'hébreu
 
-Site personnel d'Elia : publication de hidoushim classés par Parasha et par titre,
-et **« Je parle l'hébreu »**, la prise de rendez-vous en ligne (façon Doctolib) pour
-des conversations en hébreu de 30 minutes.
+Deux volets sur un même site : la **prise de rendez-vous en ligne** (façon Doctolib)
+pour des conversations en hébreu de 30 minutes, et la publication de **hidoushim**
+classés par Parasha et par titre.
 
 ## Stack technique
 
@@ -33,7 +33,7 @@ hidoushim-site/
 │   └── a-propos/
 │       └── page.tsx            # Page à propos
 ├── content/
-│   └── hidoushim/              # ← Elia dépose ses fichiers .md ici
+│   └── hidoushim/              # ← déposer les fichiers .md ici
 │       ├── pourquoi-le-monde-commence-par-beth.md
 │       ├── noah-patience-epreuve.md
 │       └── sens-profond-epreuve-avraham.md
@@ -62,7 +62,7 @@ hidoushim-site/
 | `/titres` | Tous les hidoushim (tri par date ou alphabétique) |
 | `/hidoush/[slug]` | Détail d'un hidoush |
 | `/a-propos` | Mini-bio + disclaimer |
-| `/reserver` | « Je parle l'hébreu » : calendrier des créneaux + réservation |
+| `/reserver` | Calendrier des créneaux + formulaire de réservation |
 | `/rendez-vous?id=…&jeton=…` | L'élève consulte ou annule son rendez-vous |
 | `/espace-prof` | Espace privé du professeur (mot de passe) |
 
@@ -102,7 +102,7 @@ Le site est configuré en `output: "export"` (fichiers statiques). Déployez le 
 
 ---
 
-# Je parle l'hébreu
+# La prise de rendez-vous
 
 Une conversation en hébreu de 30 minutes, réservable en ligne. Le professeur tient
 son calendrier à jour depuis `/espace-prof`, et **toute modification est visible

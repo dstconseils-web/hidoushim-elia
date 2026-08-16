@@ -7,37 +7,24 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="hero">
-        <div className="hero-hebrew">חידושים</div>
-        <h1 className="hero-title">Les Hidoushim d'Elia</h1>
+        <div className="hero-hebrew">מדברים עברית</div>
+        <h1 className="hero-title">Je parle l'hébreu</h1>
         <p className="hero-subtitle">
-          Réflexions personnelles sur les Parachiot de la Torah. Des idées à méditer, étudier et
-          approfondir.
+          Trente minutes de conversation en tête-à-tête, à votre niveau. Choisissez votre
+          créneau : la confirmation est immédiate.
         </p>
         <hr className="hero-separator" />
         <div className="hero-buttons">
-          <a href="/parasha" className="btn btn-primary">
-            📖 Par Parasha
+          <a href="/reserver" className="btn btn-primary">
+            🗓️ Réserver un créneau
           </a>
-          <a href="/titres" className="btn btn-secondary">
-            📝 Tous les titres
+          <a href="/parasha" className="btn btn-secondary">
+            📖 Les hidoushim
           </a>
         </div>
       </section>
 
-      {/* Je parle l'hébreu */}
-      <section className="hidoush-card cta-cours">
-        <div className="cta-cours-hebreu">מדברים עברית</div>
-        <div className="hidoush-card-title">Je parle l'hébreu</div>
-        <p className="hidoush-card-excerpt">
-          Trente minutes de conversation en tête-à-tête, à votre niveau. Choisissez un créneau
-          dans le calendrier : la confirmation est immédiate.
-        </p>
-        <a href="/reserver" className="btn btn-primary">
-          🗓️ Réserver un créneau
-        </a>
-      </section>
-
-      {/* Derniers hidoushim */}
+      {/* Derniers hidoushim — l'autre versant du site */}
       {hidoushim.length > 0 && (
         <section>
           <h2 className="section-title">Derniers hidoushim</h2>

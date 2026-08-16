@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════
-   Hidoushim d'Elia — Global Styles
+   Je parle l'hébreu — Global Styles
    Design: Warm parchment, editorial serif, quiet
    ═══════════════════════════════════════════════ */
 
@@ -168,8 +168,8 @@ body {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: 1.6rem;
-  font-weight: 500;
+  font-size: 2.1rem;
+  font-weight: 600;
   color: var(--text);
   margin-bottom: 1rem;
 }

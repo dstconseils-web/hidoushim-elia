@@ -15,12 +15,12 @@ export default function ReserverPage() {
       <div className="breadcrumb">
         <a href="/">Accueil</a>
         <span>›</span>
-        {NOM_PROJET}
+        Réserver
       </div>
 
       <header className="rdv-marque">
         <div className="rdv-marque-hebreu">{NOM_PROJET_HEBREU}</div>
-        <h1 className="rdv-marque-nom">{NOM_PROJET}</h1>
+        <h1 className="rdv-marque-nom">Réserver une conversation</h1>
         <p className="rdv-marque-baseline">
           Trente minutes de conversation, en tête-à-tête. Choisissez le jour et l'heure qui vous
           arrangent : la confirmation est immédiate.
