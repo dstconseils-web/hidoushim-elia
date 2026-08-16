@@ -4,7 +4,10 @@ import { markdownToHtml } from '@/lib/markdown';
 import { notFound } from 'next/navigation';
 
 export function generateStaticParams() {
-  return getAllHidoushim().map((h) => ({ slug: h.slug }));
+  const slugs = getAllHidoushim().map((h) => ({ slug: h.slug }));
+  // `output: export` refuse une liste vide : on garde une page de repli
+  // tant qu'aucun hidoush n'a encore été publié.
+  return slugs.length > 0 ? slugs : [{ slug: "bientot" }];
 }
 
 export default async function HidoushDetailPage({ params }: { params: { slug: string } }) {
