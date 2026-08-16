@@ -25,7 +25,8 @@ export const JOURS = [
 
 export const DEFAULT_SETTINGS = {
   professeur: {
-    nom: "Elia",
+    // Vide par défaut : le nom se renseigne depuis l'espace professeur.
+    nom: "",
     fonction: "Professeur d'hébreu",
     accroche: "Conversation en hébreu — 30 minutes en tête-à-tête",
     bio:

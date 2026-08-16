@@ -6,6 +6,7 @@ import {
   Reservation,
   ajouterMinutes,
   api,
+  avecProfesseur,
   dateLongue,
   telechargerIcs,
 } from "@/lib/rdv";
@@ -102,7 +103,7 @@ export default function GestionRdv() {
         </div>
         <div className="rdv-recap-ligne">
           {reservation.heure} – {ajouterMinutes(reservation.heure, reservation.duree)} ·{" "}
-          {reservation.duree} minutes avec {prof.nom}
+          {reservation.duree} minutes de conversation{avecProfesseur(prof)}
         </div>
         {prof.lieu && <div className="rdv-recap-ligne rdv-note">{prof.lieu}</div>}
       </div>

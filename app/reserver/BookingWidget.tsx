@@ -10,6 +10,7 @@ import {
   ajouterJours,
   ajouterMinutes,
   api,
+  avecProfesseur,
   dateCourte,
   dateLongue,
   debutSemaine,
@@ -205,12 +206,16 @@ export default function BookingWidget() {
 /* ── Fiche du professeur ───────────────────────────────────── */
 
 function FicheProfesseur({ prof, duree }: { prof: Professeur; duree: number }) {
+  // Tant que le professeur n'a pas renseigné son nom, la fiche reste anonyme :
+  // la fonction sert de titre et l'avatar porte la lettre ayin, pour עברית.
   const initiales = prof.nom
-    .split(/\s+/)
-    .map((m) => m[0])
-    .join("")
-    .slice(0, 2)
-    .toUpperCase();
+    ? prof.nom
+        .split(/\s+/)
+        .map((m) => m[0])
+        .join("")
+        .slice(0, 2)
+        .toUpperCase()
+    : "ע";
 
   return (
     <section className="rdv-card rdv-fiche">
@@ -218,8 +223,8 @@ function FicheProfesseur({ prof, duree }: { prof: Professeur; duree: number }) {
         {initiales}
       </div>
       <div className="rdv-fiche-texte">
-        <h2 className="rdv-fiche-nom">{prof.nom}</h2>
-        <div className="rdv-fiche-fonction">{prof.fonction}</div>
+        <h2 className="rdv-fiche-nom">{prof.nom || prof.fonction}</h2>
+        {prof.nom && <div className="rdv-fiche-fonction">{prof.fonction}</div>}
         <p className="rdv-fiche-accroche">{prof.accroche}</p>
         <ul className="rdv-fiche-meta">
           <li>🕐 {duree} minutes</li>
@@ -329,8 +334,8 @@ function Formulaire({
           <strong>{dateLongue(choisi.date)}</strong>
         </div>
         <div className="rdv-recap-ligne">
-          {choisi.heure} – {ajouterMinutes(choisi.heure, duree)} · conversation de {duree} min avec{" "}
-          {prof.nom}
+          {choisi.heure} – {ajouterMinutes(choisi.heure, duree)} · conversation de {duree} min
+          {avecProfesseur(prof)}
         </div>
       </div>
 
@@ -452,7 +457,7 @@ function Confirmation({
         {dateLongue(reservation.date)} à {reservation.heure}
         <br />
         <span className="rdv-note">
-          {reservation.duree} minutes avec {prof.nom} · {prof.lieu}
+          {reservation.duree} minutes de conversation{avecProfesseur(prof)} · {prof.lieu}
         </span>
       </p>
 

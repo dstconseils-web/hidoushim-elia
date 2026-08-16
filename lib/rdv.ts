@@ -60,6 +60,9 @@ export type Reservation = {
   creeLe: string;
 };
 
+/** " avec Sarah", ou rien tant que le professeur n'a pas renseigné son nom. */
+export const avecProfesseur = (prof: Professeur) => (prof.nom ? ` avec ${prof.nom}` : "");
+
 /** Nom du service de conversation. */
 export const NOM_PROJET = "Je parle l'hébreu";
 export const NOM_PROJET_HEBREU = "מדברים עברית";
@@ -209,7 +212,7 @@ export function fichierIcs(r: Reservation, prof: Professeur, fuseau: string): st
     `DTSTAMP:${stampUTC(Date.parse(r.creeLe))}`,
     `DTSTART:${stampUTC(debut)}`,
     `DTEND:${stampUTC(fin)}`,
-    `SUMMARY:${echapper(`${NOM_PROJET} — conversation avec ${prof.nom}`)}`,
+    `SUMMARY:${echapper(`${NOM_PROJET} — conversation en hébreu${avecProfesseur(prof)}`)}`,
     `DESCRIPTION:${echapper(`${r.duree} minutes de conversation. ${prof.lieu}`)}`,
     `LOCATION:${echapper(prof.lieu)}`,
     "END:VEVENT",

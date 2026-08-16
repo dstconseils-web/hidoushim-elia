@@ -544,8 +544,12 @@ function Fiche({
       <div className="rdv-form">
         <div className="rdv-form-ligne">
           <label>
-            Nom affiché
-            <input value={reglages.professeur.nom} onChange={(e) => maj("nom", e.target.value)} />
+            Nom affiché (facultatif)
+            <input
+              value={reglages.professeur.nom}
+              onChange={(e) => maj("nom", e.target.value)}
+              placeholder="Laissez vide pour rester anonyme"
+            />
           </label>
           <label>
             Fonction

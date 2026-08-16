@@ -88,7 +88,10 @@ test("le calendrier public est servi avec les réglages par défaut", async () =
   assert.equal(statut, 200);
   assert.equal(cal.jours.length, 7);
   assert.equal(cal.reglages.dureeCreneau, 30);
-  assert.ok(cal.reglages.professeur.nom);
+  // Pas de nom imposé par défaut : la fiche reste anonyme tant que le
+  // professeur ne l'a pas renseignée depuis son espace.
+  assert.equal(cal.reglages.professeur.nom, "");
+  assert.ok(cal.reglages.professeur.fonction);
 });
 
 test("l'espace professeur exige le bon mot de passe", async () => {
