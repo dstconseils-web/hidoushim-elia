@@ -2,10 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Je parle l'hébreu",
-  description:
-    "Trente minutes de conversation en hébreu, en tête-à-tête, et des hidoushim sur les " +
-    "Parachiot de la Torah.",
+  title: "Hidoushim d'Elia",
+  description: "Hidoushim sur les Parachiot de la Torah, par Elia.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -23,13 +21,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <nav className="site-nav">
           <div className="nav-inner">
             <a href="/" className="nav-logo">
-              <span className="nav-logo-hebrew">עברית</span>
-              <span className="nav-logo-name">Je parle l'hébreu</span>
+              <span className="nav-logo-hebrew">חידושים</span>
+              <span className="nav-logo-name">Elia</span>
             </a>
             <div className="nav-links">
               <a href="/parasha">Parasha</a>
               <a href="/titres">Titres</a>
-              <a href="/reserver">Réserver</a>
               <a href="/a-propos">À propos</a>
             </div>
           </div>
@@ -37,10 +34,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="site-main">{children}</main>
         <footer className="site-footer">
           <p>
-            Conversations en hébreu sur rendez-vous, et hidoushim au fil de l'étude.
+            Les idées publiées ici sont des hidoushim personnels, pour l'étude.
             <br />
-            Les hidoushim publiés ici sont personnels : pour toute question pratique, il faut
-            consulter un Rav.
+            Pour toute question pratique, il faut consulter un Rav.
           </p>
         </footer>
       </body>

@@ -5,15 +5,8 @@ export default function AProposPage() {
 
       <div className="about-content">
         <p>
-          <strong>Je parle l'hébreu</strong>, c'est deux choses : des conversations d'une
-          demi-heure pour pratiquer la langue, et un espace où je partage mes <em>hidoushim</em> —
-          des réflexions personnelles sur les Parachiot de la Torah.
-        </p>
-
-        <p>
-          Les conversations se réservent en ligne, à l'heure qui vous arrange. On parle,
-          simplement : vocabulaire du quotidien, prononciation, lecture, ou préparation d'un
-          texte. Débutant comme confirmé, on part d'où vous êtes.
+          Je m'appelle <strong>Elia</strong>. Ce site est un espace où je partage mes{" "}
+          <em>hidoushim</em> — des réflexions personnelles sur les Parachiot de la Torah.
         </p>
 
         <p>

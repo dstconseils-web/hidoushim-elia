@@ -7,24 +7,24 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="hero">
-        <div className="hero-hebrew">מדברים עברית</div>
-        <h1 className="hero-title">Je parle l'hébreu</h1>
+        <div className="hero-hebrew">חידושים</div>
+        <h1 className="hero-title">Les Hidoushim d'Elia</h1>
         <p className="hero-subtitle">
-          Trente minutes de conversation en tête-à-tête, à votre niveau. Choisissez votre
-          créneau : la confirmation est immédiate.
+          Réflexions personnelles sur les Parachiot de la Torah. Des idées à méditer, étudier et
+          approfondir.
         </p>
         <hr className="hero-separator" />
         <div className="hero-buttons">
-          <a href="/reserver" className="btn btn-primary">
-            🗓️ Réserver un créneau
+          <a href="/parasha" className="btn btn-primary">
+            📖 Par Parasha
           </a>
-          <a href="/parasha" className="btn btn-secondary">
-            📖 Les hidoushim
+          <a href="/titres" className="btn btn-secondary">
+            📝 Tous les titres
           </a>
         </div>
       </section>
 
-      {/* Derniers hidoushim — l'autre versant du site */}
+      {/* Derniers hidoushim */}
       {hidoushim.length > 0 && (
         <section>
           <h2 className="section-title">Derniers hidoushim</h2>
